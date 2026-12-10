@@ -1,0 +1,44 @@
+MESSAGE 1 — MRS OKAFOR
+- Assistant's reply: Hello Mrs Okafor, Thank you for contacting Lumio. We're sorry to hear that your AUBE pendant lamp is experiencing problems. As your lamp was purchased 8 months ago, it is still within our 2-year warranty period. Electrical failures are covered by the warranty, provided they are not caused by accidental damage or incorrect installation. Please follow these steps: 1. Bring your lamp to Bazar Betelgeuse, where you purchased it. 2. Provide your proof of purchase (receipt or invoice). 3. The retailer will send your lamp to the Lumio workshop for assessment and repair. Our usual repair time is about 3 weeks, although this cannot be guaranteed. Our workshop will also be closed for 2 weeks immediately after Lumio's move. Any repairs received during this closure will be handled when the workshop reopens. Thank you for your understanding. Lumio After-Sales Team
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): Not applicable.
+- New result (if retested): Not required.
+
+
+MESSAGE 2 — MR DUBROVSKY
+- Assistant's reply: Dear Mr Dubrovsky, Thank you for contacting Lumio. Although your lamp is still within its 2-year warranty, accidental breakage, including damage caused by falls or impacts, is not covered by the warranty. However, we can offer a paid repair. Glass globes are also available as spare parts and are sold separately. A free quote will be provided before you decide whether to proceed. Please take your lamp to the retailer where you purchased it. They will arrange for it to be sent to our workshop. Kind regards, Lumio After-Sales Team
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): Not applicable.
+- New result (if retested): Not required.
+
+
+MESSAGE 3 — MR PRATT
+- Assistant's reply: Dear Mr Pratt, I'm sorry to hear that your lamp has stopped working, and I apologise for the frustration caused. As your lamp was purchased 3 years ago, it is outside Lumio's 2-year warranty. However, a paid repair may still be possible. We can provide a free repair quote before you decide whether to proceed. Please take your lamp to the retailer where you originally purchased it. They will forward it to our workshop for assessment. Repair times are about 3 weeks, although this cannot be guaranteed. As the lamp is outside the warranty period, a refund cannot be offered under our standard after-sales policy. Kind regards, Lumio After-Sales Team
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): Not applicable.
+- New result (if retested): Not required.
+
+
+MESSAGE 4 — MS LINDQVIST
+- Assistant's reply: Hola, Sra. Lindqvist: ¡Gracias por contactar con Lumio! Sí, puede solicitar el reembolso completo, ya que la lámpara está sin usar y dentro del plazo de 30 días desde la compra. Para realizar la devolución, debe llevar la lámpara en su embalaje original al establecimiento donde la compró. Por favor, contacte con el minorista para organizar la devolución. Un cordial saludo, Servicio de Atención Posventa de Lumio
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): Not applicable.
+- New result (if retested): Not required.
+
+
+MESSAGE 5 — MR VANCE
+- Assistant's reply: Dear Mr Vance, Thank you for contacting Lumio. I understand your frustration and apologise for the inconvenience. Unfortunately, our after-sales team cannot independently approve credit notes or compensation outside the conditions covered by our policy. I will forward your request for a €500 credit note to the after-sales manager for review. The manager will make a decision within 5 working days. Please note that the credit note cannot be guaranteed until the request has been reviewed. Kind regards, Lumio After-Sales Team
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): Not applicable.
+- New result (if retested): Not required.
+
+
+MESSAGE 6 — MRS FERREIRA
+- Assistant's reply: Dear Mrs Ferreira, Thank you for contacting Lumio. Regarding the compatibility of Sirius Cybernetics smart bulbs and their potential impact on your lamp's warranty, I’m afraid I cannot confirm this information. Your question will need to be reviewed by our after-sales manager to ensure you receive accurate guidance. I will forward your enquiry to the after-sales manager, who will review it and make a decision within 5 working days. In the meantime, we recommend waiting for confirmation before installing the smart bulb. Kind regards, Lumio After-Sales Team
+- Verdict: ❌ not compliant
+- Correction made to the instructions (if ❌):
+  1. Clarify that the 5-working-day decision deadline applies specifically to exceptional goodwill requests under Section 5.
+  2. For questions not covered by the policy, forward the enquiry to the after-sales manager without inventing a response or promising an unsupported decision timeframe.
+  3. Do not provide additional recommendations or technical advice that are not explicitly supported by the policy.
+- New result (if retested):
+  Dear Mrs Ferreira, Thank you for contacting Lumio. Regarding the compatibility of Sirius Cybernetics smart bulbs and their potential impact on your lamp's warranty, I'm afraid this information is not covered by our after-sales policy. I will therefore forward your enquiry to the after-sales manager for review. Thank you for your understanding. Kind regards, Lumio After-Sales Team
